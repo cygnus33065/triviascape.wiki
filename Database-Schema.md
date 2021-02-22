@@ -1,3 +1,5 @@
+![Database Schema](https://github.com/cygnus33065/triviascape/blob/main/TriviascapeSchema.png)
+
 # `USERS`
 
 | Column Name | Data Type | Details     |
