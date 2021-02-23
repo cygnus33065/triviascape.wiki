@@ -8,10 +8,10 @@
 
 ## Create/Delete Decks
 * form to create deck
-* form to creats questions for deck
+* form to create questions for deck
 * delete question/deck button for deck creator
 ## Study Decks
-* button to study deck
+* button to play deck
 * ~~buttons to mark each question for level of additional study needed~~
 ## Tags/Categories
 * categories for decks
