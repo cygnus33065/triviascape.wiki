@@ -12,7 +12,7 @@
 * delete question/deck button for deck creator
 ## Study Decks
 * button to study deck
-* buttons to mark each question for level of additional study needed
+* ~~buttons to mark each question for level of additional study needed~~
 ## Tags/Categories
 * categories for decks
 * sub categories for each category
