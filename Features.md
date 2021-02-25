@@ -3,7 +3,7 @@
 ***
 
 ## Live Website
-[ ] hosted on Heroku
+- [ ] hosted on Heroku
 [ ] [Triviascape](https://triviascape.herokuapp.com/)
 
 ## Create/Delete Decks
